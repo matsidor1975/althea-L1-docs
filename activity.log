@@ -135,3 +135,4 @@
 2025-10-12 05:24:46 remove deprecated code
 2025-05-22 13:01:50 update schema migration
 2025-03-16 16:35:55 adjust error messages
+2025-05-27 20:03:10 adjust validation rules
