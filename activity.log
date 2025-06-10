@@ -1468,3 +1468,4 @@
 2025-09-14 01:16:50 add fallback
 2025-05-25 12:49:54 temporary fix
 2025-08-05 10:39:32 add helper function
+2025-06-10 08:18:51 fix null pointer
